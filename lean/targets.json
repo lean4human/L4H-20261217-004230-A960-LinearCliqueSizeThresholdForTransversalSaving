@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-004230-A960-LinearCliqueSizeThresholdForTransversalSaving",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fbe821369fba91e9a87b1854b349223fdf94a291447b050483d0b29c69cbc383",
+      "source": {
+        "revision": "d8b1d5056c5c108bd1a2b2e10fad4d5885f0305e",
+        "path": "README.md",
+        "sha256": "0dcda05f304027f5ba87126eaa43a447c695be464332d4c8799353919b05cfa2",
+        "authors": [
+          "Paul Erdős",
+          "Tibor Gallai",
+          "Zsolt Tuza"
+        ],
+        "locator": "Erdős Problems 611, second question in the problem box. Linear comparison from the theorem at the start of Cinna Davis’s The order of the clique threshold in Erdős 611.",
+        "prior_credit": "The threshold question is attributed to Paul Erdős, Tibor Gallai and Zsolt Tuza. Cinna Davis states and argues for the linear comparison in a separate manuscript."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a finite simple graph $G$, let $\\tau(G)$ be the least size of a set of vertices meeting every inclusion-maximal clique. Fix $0<c<1$. For each positive integer $n$, let $k_c(n)$ be the least nonnegative integer $k$ such that every graph $G$ on $n$ vertices in which each maximal clique has at least $k$ vertices satisfies $\\tau(G)<(1-c)n$. Is $k_c(n)=\\Theta_c(n)$ for every such $c$?",
+          "title": "Linear growth of the maximal clique size threshold for a transversal saving (Erdős Problem 611)",
+          "value": "The comparison gives a definite order of growth to verify for the least size threshold, with constants allowed to depend on the prescribed saving fraction."
+        },
+        "zh": {
+          "statement": "设 $\\tau(G)$ 是有限简单图 $G$ 中与每个按包含关系极大的团相交的顶点集的最小大小。固定 $0<c<1$。对每个正整数 $n$，定义 $k_c(n)$ 为满足下述条件的最小非负整数 $k$。只要一个有 $n$ 个顶点的图 $G$ 的每个极大团都至少有 $k$ 个顶点，就有 $\\tau(G)<(1-c)n$。对每个这样的 $c$，是否有 $k_c(n)=\\Theta_c(n)$？",
+          "title": "横截集节省固定比例顶点所需的极大团大小阈值是否为线性阶（Erdős 问题 611）",
+          "value": "该命题给出了可验证的阈值增长阶，并明确比较常数可以依赖要求节省的顶点比例。"
+        }
+      }
+    }
+  }
 }
